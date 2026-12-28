@@ -1,0 +1,32 @@
+\begin{table}[!htb]
+    \centering
+    \caption{Lasso and MLP on the same development split. Each indented row adds one feature to the inputs in the group heading. Widths give the units in successive hidden layers selected by validation $\tau_b$. Bold type marks the highest validation $\tau_b$ for each model among these eleven input sets.}
+    \label{tab:lasso_validation}
+    \footnotesize
+    \setlength{\tabcolsep}{3pt}
+    \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xccclccc@{}}
+        \toprule
+        & \multicolumn{3}{c}{Lasso} & \multicolumn{4}{c}{MLP} \\
+        \cmidrule(lr){2-4}\cmidrule(l){5-8}
+        & Train & \multicolumn{2}{c}{Validation} & & Train & \multicolumn{2}{c}{Validation} \\
+        \cmidrule(lr){3-4}\cmidrule(l){7-8}
+        Inputs & MAE & MAE & $\tau_b$ & Widths & MAE & MAE & $\tau_b$ \\
+        \midrule
+        All 13 centralities  & 0.884 & 0.921 & 0.430 & 64, 64 & 1.460 & 1.465 & 0.353 \\
+        PageRank and degree  & 0.892 & 0.932 & \textbf{0.482} & 32 & 0.666 & 0.677 & 0.506 \\
+        PageRank, degree and word count  & 0.867 & 0.909 & 0.282 & 64, 64, 64 & 0.575 & 0.629 & 0.520 \\
+        \addlinespace
+        \multicolumn{8}{@{}l}{\textit{PageRank, degree and word count plus one lexical feature}} \\
+        \quad Gulpease index  & 0.867 & 0.909 & 0.282 & 128, 128, 128 & 0.611 & 0.650 & 0.518 \\
+        \quad Number of sentences  & 0.867 & 0.909 & 0.282 & 64, 64 & 0.599 & 0.645 & 0.517 \\
+        \quad Flesch reading ease  & 0.865 & 0.908 & 0.277 & 64, 64 & 0.564 & 0.630 & 0.510 \\
+        \quad Average word length  & 0.867 & 0.909 & 0.282 & 128, 128 & 0.563 & 0.631 & 0.515 \\
+        \quad Number of characters  & 0.867 & 0.909 & 0.282 & 64, 64, 64 & 0.596 & 0.644 & 0.508 \\
+        \quad Lexical density  & 0.795 & 0.837 & 0.351 & 64, 64 & 0.554 & 0.625 & 0.520 \\
+        \addlinespace
+        \multicolumn{8}{@{}l}{\textit{PageRank, degree, word count and lexical density plus one feature}} \\
+        \quad Publication age  & 0.795 & 0.837 & 0.351 & 64 & 0.521 & 0.592 & 0.548 \\
+        \quad Judgment-citation count  & 0.746 & 0.827 & 0.423 & 90, 90, 90 & 0.482 & 0.547 & \textbf{0.598} \\
+        \bottomrule
+    \end{tabularx}
+\end{table}

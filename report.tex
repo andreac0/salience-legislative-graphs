@@ -1,0 +1,32 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{booktabs,tabularx,graphicx,amsmath,placeins,caption}
+\setlength{\parindent}{0pt}
+\begin{document}
+{\Large\bfseries Beyond Centrality}\\[4pt]
+{\large Replication tables and figures}\\[12pt]
+The table numbers follow the manuscript. Criterion-level LLM ratings are unavailable
+in this release, so Tables 1 and 4 are omitted. Table 5 gives the feature definitions.
+\setcounter{table}{1}
+\input{outputs/table2}
+\input{outputs/table3}
+\FloatBarrier
+\setcounter{table}{4}
+\input{outputs/table5}
+\clearpage
+\input{outputs/table6}
+\input{outputs/table7}
+\input{outputs/table8}
+\clearpage
+\setcounter{figure}{4}
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{outputs/salience_correlations.pdf}
+\caption{Rank agreement among centralities and the LLM reference for the 2,000 development provisions.}
+\end{figure}
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{outputs/diagnostics.pdf}
+\caption*{Additional diagnostics. The dashed line indicates exact agreement between predicted and reference scores.}
+\end{figure}
+\end{document}

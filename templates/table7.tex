@@ -1,0 +1,21 @@
+\begin{table}[!htb]
+    \centering
+    \caption{Lasso and MLP with law type and department. Each $+$ adds a feature to the preceding row. Bold type marks the highest validation $\tau_b$ for each model across all fifteen input sets. The MLP results use seed 42. The last column gives the range over seeds 42--46 with the chosen widths held fixed.}
+    \label{tab:mlp_validation}
+    \footnotesize
+    \setlength{\tabcolsep}{2.5pt}
+    \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xccclcccc@{}}
+        \toprule
+        & \multicolumn{3}{c}{Lasso} & \multicolumn{5}{c}{MLP} \\
+        \cmidrule(lr){2-4}\cmidrule(l){5-9}
+        & Train & \multicolumn{2}{c}{Validation} & & Train & \multicolumn{3}{c}{Validation} \\
+        \cmidrule(lr){3-4}\cmidrule(l){7-9}
+        Inputs & MAE & MAE & $\tau_b$ & Widths & MAE & MAE & $\tau_b$ & $\tau_b$ range \\
+        \midrule
+        PageRank, degree, word count, law type and department  & @@0@@ \\
+        $+$ Lexical density  & @@1@@ \\
+        $+$ Judicial-citation indicator  & @@2@@ \\
+        $+$ Judgment-citation count  & @@3@@ \\
+        \bottomrule
+    \end{tabularx}
+\end{table}

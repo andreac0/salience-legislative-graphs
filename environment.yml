@@ -1,0 +1,8 @@
+name: legislative-salience
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.9
+  - pip
+  - pip:
+      - -r requirements.txt
