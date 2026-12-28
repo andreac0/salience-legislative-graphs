@@ -1,0 +1,36 @@
+# Local Python environments, caches and configuration
+__pycache__/
+*.py[cod]
+.cache/
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+
+# Generated analysis, reports and release archives
+/outputs/
+/dist/
+*.pdf
+*.zip
+/report.aux
+/report.fdb_latexmk
+/report.fls
+/report.log
+/report.synctex.gz
+
+# Keep only the documented inputs and test fixtures
+*.xlsx
+/data/*
+!/data/README.md
+!/data/expert_ratings.csv
+!/data/model_features.csv
+!/data/salience_1_to_6_dev.csv
+!/data/salience_1_to_6_test.csv
+/reference/*
+!/reference/bootstrap.csv
+!/reference/centralities.csv
+!/reference/expert_agreement.csv
+!/reference/selection.csv
+!/reference/table[235678].tex
